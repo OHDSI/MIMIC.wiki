@@ -1,6 +1,6 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
-## Monday, August 24, 2020 - Weekly requirements meeting
+## Monday, August 31, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Tom Pollard, Dima, Benjamin, Mik, Anna, Juan Banda, Greg, Vojtech, Dave
 
 MIMIV IV demo dataset - approval pending, maybe delivery of preliminary version to Dev team
