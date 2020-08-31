@@ -1,5 +1,35 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, August 24, 2020 - Weekly requirements meeting
+Attendees - Manlik, Andrew, Tom Pollard, Dima, Benjamin, Mik, Anna, Juan Banda, Greg, Vojtech, Dave
+
+MIMIV IV demo dataset - approval pending, maybe delivery of preliminary version to Dev team
+Team is performing trainings - 
+
+**Waveform:** 
+- explore alternative formats (10 different flavors present in MIMIC DB)
+- keep existing storage location for waveforms? => avoid duplicating waveform data
+Manlik => currently exploring wfdb conversion to xml 
+existing tools partially outdated, existing python library still maintained
+
+Considerations for waveform processing:
+ - import of waveform (raw) data
+ - accessibility for research / analysis
+ - size (storage)
+ - normalization (device independent) [normalizing against 1mV for ECGs, unit conversion for individual values]
+ - extraction of metadata / clinical findings (source: automatic findings vs. actual confirmed clinical finding) / structured values => annotate WF (during ETL or before?)
+ - waveform capturing event as base information
+
+Andrew to lead waveform sub-group:
+Manlik co-leads
+Approach Benjamin Moody to explore possibilities regarding waveform formats and storage location
+
+Next steps:
+Odysseus takes on core tables to be represented in GCP OMOP CDM (v5.3.1, v6 tables optionally to be filled?)
+ Vojtech would like to contribute in consulting the ETL logic for core tables (visit detail!)
+Volunteers can approach the ED and CXR sections to come up with ETL logic: 
+ ask Nicolas Paris, Adrien Parrot (maybe reservations against GCP), Jose Posada, 
+
 ## Friday, August 28, 2020 - OMOP CDM Environment discussion
 Attendees - Tom Pollard, Dima, Anna, Konstantin, Mik
 
