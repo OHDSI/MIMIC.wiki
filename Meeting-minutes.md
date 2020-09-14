@@ -1,5 +1,13 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, September 14, 2020 - Weekly requirements meeting
+Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Greg, Dave
+
+Odysseus GCP Development Environment live, started on ETL for dimension tables, Anna shows first results from demo dataset
+Training for PhysioNet credentialing done - credentials pending
+Manlik provides summary about meeting with the CHoRus waveform group, 
+more interaction for the waveform area with PhysioNet experts would be helpful  => Tom provides contact into the group
+
 ## Monday, August 31, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Tom Pollard, Dima, Benjamin, Mik, Anna, Juan Banda, Greg, Vojtech, Dave
 
