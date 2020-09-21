@@ -1,5 +1,17 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, September 21, 2020 - Weekly requirements meeting
+Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech
+
+Discussion around Waveform embedding into the OMOP CDM. Visit_detail table has been brought up as a possibility to create waveform instances and link them to derived data via the visit_detail_id. The table gives us visit_detail_source_value to keep the link to the actual waveform data and ways to classify the waveform type (to be discussed).
+
+Deliverables: Production OMOP CDMs in BQ @ PhysioNet GCP, one for the demo dataset, a second one for the full MIMIC IV dataset
+Additionally a downloadable zip file with OMOP CDM csv files formatted for a postgreSQL DB / SQLLite (Vojtech) - how to deal with waveforms?
+
+Task for Vojtech: Investigate data elements for features derived from waveforms
+
+Next meeting (September 28) Andrew and Manlik will give insights into their discussions around waveform and waveform formats with the CHOruS group (including the AtriumDB solution). Design and decisions around waveform representation / infrastructure to be discussed. 
+
 ## Monday, September 14, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Greg, Dave
 
