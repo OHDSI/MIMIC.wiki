@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, October 5, 2020 - Weekly requirements meeting
+Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech, Gigi, Derek, Tom, Jeff, Chris
+
+Clarification around qualifier values: keep with basic standard concepts for phase 1, preserve information what could be covered in CDM v6.0
+
+Collaboration opportunities around other MIMIC to OMOP projects, waveform processing
+=> Gigi Lipori, Derek Merck, Christopher Harle - join the meetings
+
+Request by Tom: COVID19 related concepts that have no mapping to LOINC - please report these to Tom for follow up (e.g. test vs. results)
+
 ## Monday, September 21, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech
 
