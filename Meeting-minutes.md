@@ -10,6 +10,16 @@ Collaboration opportunities around other MIMIC to OMOP projects, waveform proces
 
 Request by Tom: COVID19 related concepts that have no mapping to LOINC - please report these to Tom for follow up (e.g. test vs. results)
 
+Request by Vojtech: contact him to discuss unit-testing (once we get there)
+
+
+## Monday, September 28, 2020 - Weekly requirements meeting
+Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech, Tom, Jeff, Ben Moody
+
+Manlik showed waveform extraction progress
+recording to be found [here](https://odysseusinc.zoom.us/rec/share/u7Fer-BNW4KFtjoxgvUzV7Hvkq0OokATgJOitmghfGWPe2SVo4FIDO-6GOgLKuo.8rFZhozdC5Y-qanu) ( Passcode: %7J2h9Xx )
+
+
 ## Monday, September 21, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech
 
