@@ -3,12 +3,15 @@ This is a collection of meeting minutes. Latest entries are in the top.
 ## Monday, October 5, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech, Gigi, Derek, Tom, Jeff, Chris
 
-Clarification around qualifier values: keep with basic standard concepts for phase 1, preserve information what could be covered in CDM v6.0
+Clarification around qualifier values: keep with basic standard concepts for phase 1, preserve information that could be covered in CDM v6.0, so we can return to it later.
 
 Collaboration opportunities around other MIMIC to OMOP projects, waveform processing
 => Gigi Lipori, Derek Merck, Christopher Harle - join the meetings
 
+Here’s a [link](https://repository.library.brown.edu/studio/collections/id_821/) to the Rhode Island Hospital Emergency Med telemetry data set.
+
 Request by Tom: COVID19 related concepts that have no mapping to LOINC - please report these to Tom for follow up (e.g. test vs. results)
+Hua Xus UT [site](https://clamp.uth.edu/covid/loinc.php) - (Andrew can provide direct contact address if needed)
 
 Request by Vojtech: contact him to discuss unit-testing (once we get there)
 
