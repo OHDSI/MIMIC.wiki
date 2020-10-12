@@ -11,3 +11,4 @@ The following requirements are in scope for the first phase:
 - ETL of MIMIC IV table sections Core, Hosp and ICU (Sections ED and CXR optional addition or part of second phase)
 - Waveform metadata processing and mapping to standard concepts, association of waveform raw data
 
+Scope and Approach are described in this [slide deck](https://github.com/OHDSI/MIMIC/blob/master/MIMIC-IV_Scope_Approach.pdf).
