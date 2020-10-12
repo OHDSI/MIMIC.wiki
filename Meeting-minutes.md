@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, October 12, 2020 - Weekly requirements meeting
+Attendees - Manlik, Dima, Mik, Anna,  Gigi, Jeff
+
+Manlik reached out to Benjamin Moody for MIMIC IV waveform samples / files
+
+Define process to access individual waveforms out of a collection built in OHDSI tool-set => brainstorm meeting in our next regular call (26th)
+
+=> Gigi collects possible pitfalls they encountered in their project
+
 ## Monday, October 5, 2020 - Weekly requirements meeting
 Attendees - Manlik, Andrew, Dima, Mik, Anna, Juan Banda, Vojtech, Gigi, Derek, Tom, Jeff, Chris
 
