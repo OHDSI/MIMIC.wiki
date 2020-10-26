@@ -15,6 +15,8 @@ Apache 2.0 license for the ETL code
 
 Vojtech is responsible for uploading material to PhysioNet publication. First Authorship can still be claimed :-)
 
+[meeting recording](https://odysseusinc.zoom.us/rec/share/qg1AIqztVE5MJnw_4KS9Ngn9GH9sDJHcvHOK2qJOJzTxDCyYAWRriuDvI3MmE7PB.RgUg7iUro7MXqXqk)
+(nb+b8aR&) 
 
 ## Monday, October 12, 2020 - Weekly requirements meeting
 Attendees - Manlik, Dima, Mik, Anna,  Gigi, Jeff
