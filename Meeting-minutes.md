@@ -1,5 +1,31 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 2, 2020 - Weekly requirements meeting
+Attendees - Manlik, Dima, Mik, Anna, Gigi,  Andrew, Jeff, Connor, Tom
+
+- moving on to PhysioNet: deliver full load as csv for starters, provide ETL going forward
+- ATLAS in a different place than PhysioNet? Probably no resources available for Maintenance. OHDSI community? => Andrew / Gigi 
+- no news around MIMIC IV waveforms, Tom contacts Benjamin
+- timeline change - mid of December
+- how to proceed after end of current project? => First Author drives 
+
+- benefit over existing MIMIC IV BigQuery?
+  new dataset, tools / platform, community, waveform 
+
+- Other MIMIC III to MIMIC IV transition projects / publications?
+  in PhysioNet? reproducibility of previous MIMIC III analyses on MIMIC IV OMOP
+- Gigi provides papers about MIMIC III 
+
+- Tom to provide unit tests and use cases from MIMIC IV for testing the OMOP CDM
+
+- Andrew investigates battery of tests for synthetic data potentially to be used on MIMIC IV source and OMOP CDM target
+
+- Manlik: while processing waveforms, discovered that there are no LOINC standard concepts for a number of EKG leads; For arterial blood pressure no matching segment designations (peak systolic pressure) => what to implement in first phase? identify gaps to 100% coverage and prioritize
+
+- Next meeting: discuss gaps and priorities, present unit test procedures (involve RiaH?)
+
+ => meeting recording (in process)
+
 ## Monday, October 26, 2020 - Weekly requirements meeting
 Attendees - Manlik, Dima, Mik, Anna, Gigi, Vojtech, Andrew, Jeff, Juan
 
