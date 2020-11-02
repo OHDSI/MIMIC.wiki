@@ -24,7 +24,8 @@ Attendees - Manlik, Dima, Mik, Anna, Gigi,  Andrew, Jeff, Connor, Tom
 
 - Next meeting: discuss gaps and priorities, present unit test procedures (involve RiaH?)
 
- => meeting recording (in process)
+ => [meeting recording](https://odysseusinc.zoom.us/rec/share/24jaqJUkUnyZ2wZIeiEDV9zS-GINRI-EmROGjOFamEfNTTgTGnoH7itGY--NvIDd.OvLBZgVMBM_vLr0U)
+ (6Vp#MQr2)
 
 ## Monday, October 26, 2020 - Weekly requirements meeting
 Attendees - Manlik, Dima, Mik, Anna, Gigi, Vojtech, Andrew, Jeff, Juan
