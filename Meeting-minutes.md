@@ -1,5 +1,24 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+
+## Monday, November 9, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi,  Andrew, Jeff, Juan, Tom
+
+Waveform processing:
+- de-duplication
+- annotation of values with algorithm / provenance
+
+Andrew checks with N3C how to provide / update DOIs 
+PhysioNet might be able to provide DOIs for the project: maps to an URN / URL - PhysioNet would take responsibility for maintaining the landing page
+(alternatively submit to zenodo.org and link to github repository)
+
+Current state:
+- explain specimen (Sepsis use case) and dose era (pick the algorithm) impediments
+
+Next meeting:
+- Define together the tests that would satisfy as acceptance criteria for the project
+
+
 ## Monday, November 2, 2020 - Weekly requirements meeting
 Attendees - Manlik, Dima, Mik, Anna, Gigi,  Andrew, Jeff, Connor, Tom
 
