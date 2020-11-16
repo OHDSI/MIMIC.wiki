@@ -1,14 +1,35 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 16, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Dima, Tom
+
+employ Achilles / DQD for initial checks
+
+acceptance criteria for Unit Testing (UT):
+- general OMOP consistency check
+- adopt some of the MIMIC unit tests
+
+acceptance criteria for User Acceptance Testing (UAT): 
+- reproduce two literature results
+- for waveform testing - compare charted values (e.g. Blood pressure, Resp Rate) against waveform extracted data by approximate timestamp
+
+=> produce documentation based on UT / UAT results (including mapping rates etc.)
+
+ToDo:
+- Jeff might be able to host an Atlas instance
+- verify how billing can be correctly addressed (needs a project for each 3rd party?)
+- MIMIC IV waveform data not yet available (Tom pings Benjamin)
+
+plan: start next week with MIMIC IV full dataset / prepare transition to PhysioNet
 
 ## Monday, November 9, 2020 - Weekly requirements meeting
-Attendees - Manlik, Mik, Anna, Gigi,  Andrew, Jeff, Juan, Tom
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, Jeff, Juan, Tom
 
 Waveform processing:
 - de-duplication
 - annotation of values with algorithm / provenance
 
-Andrew checks with N3C how to provide / update DOIs 
+Andrew checks with N3C how to provide / update DOIs; 
 PhysioNet might be able to provide DOIs for the project: maps to an URN / URL - PhysioNet would take responsibility for maintaining the landing page
 (alternatively submit to zenodo.org and link to github repository)
 
