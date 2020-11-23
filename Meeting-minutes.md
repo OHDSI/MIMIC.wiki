@@ -8,11 +8,29 @@ To use Atlas with Google login (IAM), apparently the Atlas should be running ins
 
 Benjamin ready to copy MIMIC IV waveforms to hard disk for Manlik. Tom gets the address!
 
+Waveform POC with reduced coverage: cover Demo Dataset (ECG, RR) / 10 patients in MIMIC IV (ECG, RR)
+
 Refining Custom Mapping in Demo Dataset to increase Mapping Rate - 
 
 Transition to MIMIC IV full conversion now.
 
+Compare results between selected MIMIC IV unit tests and respective OMOP Unit Tests
+
 Extract MIMIC OMOP CDM for Vojtech (csv, rds) to support adding this to the PhysioNet data release.
+
+Work in github issue tracker, publish current version (as 0.5) and start discussion in Forum, advocate for collecting contributions in the github.
+
+Establish a (desktop) connection by R to the OMOP CDM @ BQ (google SDK / console?) 
+
+Community involvement for (User Acceptance) Testing: 
+- Concept prevalence testing?
+- Run Tests as of Test Plan (reproducing 2 literature based studies)
+ - [obesity study](https://github.com/deliberato/Obesity-project)
+ - Vasopressin + Lactate
+- Review Custom Mapping Spreadsheets 
+- histogram checking: statistical distribution (Jeff)
+
+Next step: actual study? 
 
 ## Monday, November 16, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Dima, Tom
@@ -24,7 +42,7 @@ acceptance criteria for Unit Testing (UT):
 - adopt some of the MIMIC unit tests
 
 acceptance criteria for User Acceptance Testing (UAT): 
-- reproduce two literature results
+- reproduce two literature results (Tom wants to ask for code associated with that)
 - for waveform testing - compare charted values (e.g. Blood pressure, Resp Rate) against waveform extracted data by approximate timestamp
 
 => produce documentation based on UT / UAT results (including mapping rates etc.)
