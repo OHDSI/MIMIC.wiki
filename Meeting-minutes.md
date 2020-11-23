@@ -1,5 +1,19 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 23, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Dima, Tom, Andrew, Jeff, Vojtech
+
+PhysioNet environment is prepared to host data but not the application
+To use Atlas with Google login (IAM), apparently the Atlas should be running inside the same project as the data.
+
+Benjamin ready to copy MIMIC IV waveforms to hard disk for Manlik. Tom gets the address!
+
+Refining Custom Mapping in Demo Dataset to increase Mapping Rate - 
+
+Transition to MIMIC IV full conversion now.
+
+Extract MIMIC OMOP CDM for Vojtech (csv, rds) to support adding this to the PhysioNet data release.
+
 ## Monday, November 16, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Dima, Tom
 
