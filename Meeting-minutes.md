@@ -7,7 +7,19 @@ Jeff researches how to make ATLAS traffic payable to the requestor instead of th
 
 For waveform storage: define Base-URL at Physionet GCP Storage, define folder / filename conventions
 
-next steps: complete / fix / enrich MIMIC IV full dataset, add waveforms, move to PhysioNet
+next steps: complete / fix / enrich MIMIC IV full dataset, add waveforms, move to PhysioNet (submit files in PhysioNet review process => Tom & Vojtech clarify the means to do this)
+
+Unit Testing vs. integration tests:
+- basic logic / functional / data consistency test scripts (take some inspiration from MIMIC unit tests, adopt WhiteRabbit/RiaH approach)
+   how much of what can be tested has been tested? => create test data input? 
+- Coverage rate (tables / fields) => metrics
+- Achilles / DQD (Vojtech)
+
+Release Achilles data in the restricted PhysioNet schemas
+
+Future: set up a process for sending feedback, contributions and creating issues
+=> keep the github alive, enrich existing ETL and documentation, 
+
 
 ## Monday, November 23, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Dima, Tom, Andrew, Jeff, Vojtech
