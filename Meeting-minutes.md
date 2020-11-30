@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 30, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, 
+
+Jeff researches how to make ATLAS traffic payable to the requestor instead of the data holder
+
+For waveform storage: define Base-URL at Physionet GCP Storage, define folder / filename conventions
+
+next steps: complete / fix / enrich MIMIC IV full dataset, add waveforms, move to PhysioNet
+
 ## Monday, November 23, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Dima, Tom, Andrew, Jeff, Vojtech
 
