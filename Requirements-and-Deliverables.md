@@ -14,7 +14,9 @@ The following requirements are in scope for the first phase:
 The deliverables that have been defined in the project group are:
 - OMOP CDM (BQ) in PhysioNet environment with MIMIC IV Demo data (waveform part still to be determined)
 - OMOP CDM (BQ) in PhysioNet environment with MIMIC IV full data (access to OHDSI tool ATLAS using PhysioNet Google IAM)
-- GitHub repository with ETL logic and mapping master files for reproducing the ETL from MIMIC IV into a BigQuery OMOP CDM instance (other DB specific ETLs subject to community effort)
+- GitHub repository with ETL logic, basic data consistency logic and custom mapping master files for reproducing the ETL from MIMIC IV into a BigQuery OMOP CDM instance (other DB specific ETLs subject to community effort)
+- Additional documentation for ETL specifications
+- Test Plan for User Acceptance Testing
 
 
 
