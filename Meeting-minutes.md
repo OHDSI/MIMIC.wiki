@@ -1,7 +1,22 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+
+## Monday, December 07, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom, Vojtech
+
+MIMIC full ETL in advanced stage - 
+mapping gaps: drugs 84% - place of service - measurements (chartevents) - 
+value & value_num: how to deal with entries in both columns (when non matching after string to number conversion) - run SQL to detect such cases
+
+Move data to PhysioNet: 
+- file formats tested for export: avro / csv
+- preferred import format by PhysioNet: single csv for each table, instructions / ddl for GBQ, (PostgreS)
+- move GBQ project over to PhysioNet?
+
+Next steps: provide metrics report for full MIMIC ETL (SQL for this will go to the github), package the OMOP Demo dataset (avro for PhysioNet, csv for Vojtech to run DQD)
+
 ## Monday, November 30, 2020 - Weekly requirements meeting
-Attendees - Manlik, Mik, Anna, Gigi, Andrew, 
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, Jeff, Tom, Vojtech
 
 Jeff researches how to make ATLAS traffic payable to the requestor instead of the data holder
 
