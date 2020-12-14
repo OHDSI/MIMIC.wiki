@@ -24,7 +24,8 @@ PhysioNet prerequisites: no additional costs other than data hosting / no additi
 
 **Mik** to create WhiteRabbit / RiaH extract to support the specifications documentation
 
-Meeting recording: ----
+[meeting recording](https://odysseusinc.zoom.us/rec/share/hh6V9F3ix-T7u0fyMtQdRE2QGwd0OUxvBtUlV7c5Cx2cZi0QMGp5D_bMHcgZfu7g.5tAG1hVMmhyk0u_y)
+( pw: .%aT%0^e )
 
 ## Monday, December 07, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom, Vojtech
