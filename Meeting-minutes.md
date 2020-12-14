@@ -1,5 +1,30 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, December 14, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Jeff, Tom
+
+**Anna/Mik/Tom**: Move to PhysioNet (Demo & full separately)
+- extract to storage bucket, grant access to Tom for pulling it from there
+- DDL to create OMOP CDM
+- Local Vocabulary import scripts (Athena vocab import in github)
+- CDM import scripts
+=> next meeting to cover the Demo import, then maybe kick off the full import after
+
+**Manlik** to provide reduced / small sample of waveform derived measurements for POC
+
+Atlas pointing to PhysioNet with google authentication - presumably requires to be in one environment
+- costs occuring for Atlas hosting
+- costs occuring for queries => how can cost be born by accessing user?
+
+PhysioNet prerequisites: no additional costs other than data hosting / no additional user maintenance other than central IAM for BigQuery
+
+**Jeff** to research a solution for the above.
+
+=> **Mik**: can we grant access to Jeff (jeff@endpoint.health) to Demo Dataset in Odysseus GCP for pointing an external Atlas to it?
+
+**Mik** to create WhiteRabbit / RiaH extract to support the specifications documentation
+
+Meeting recording: ----
 
 ## Monday, December 07, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom, Vojtech
