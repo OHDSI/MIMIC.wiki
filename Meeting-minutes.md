@@ -1,5 +1,25 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, December 21, 2020 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Jeff, Tom, Andrew
+
+Initiate submission to PhysioNet
+=> Mik, Andrew collaborate with Vojtech to create submission, watch quality and requirements (Tom provides standard requirements, guidelines exist on [PhysioNet](https://physionet.org/about/publish/#guidelines))
+- **guide Tom** for implementation of local PhysioNet Demo OMOP CDM
+- describe method for creating csv extracts for delivery
+- create snapshot of github repository (to preserve the version that has been used for the final ETL)
+- usage notes: mention limitations, challenges experienced, 
+
+- introduce reduced POC waveform data into CDM
+- disk with waveforms ready to be sent to Manlik => Manlik continues to analyze
+
+- DQD results: in the documentation explain FAILed steps that cannot be fixed 
+
+- continue exploring possibilities supporting PhysioNet (e.g with Google credits / grant) so that an ATLAS and other OHDSI tools can be run inside the environment
+
+- User Acceptance Test: Gigi and Andrew to participate - together define the purpose & approach of the Tests.
+
+
 ## Monday, December 14, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Jeff, Tom
 
