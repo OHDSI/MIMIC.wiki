@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, January 4, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Jeff, Tom, Andrew, Vojtech
+
+- Submission: Vojtech started [draft](https://docs.google.com/document/d/1PkKCbTrK2RMy8aR-UkkoRK2JxLaieEHD8Rm4VQeTSG0/edit); check on sequence (MIMIC IV Demo dataset available, conversion performed, submission uploaded)
+- DQD: reduce load and limit checks omitting "Atemporal" subcategories
+- Waveform Harddisk waiting to be shipped to Manlik
+- Future Space for converted Waveforms to be determined 
+- PhysioNet CDM funding: Greg & Andrew to discuss with Google people possible credit donation
+
 ## Monday, December 21, 2020 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Jeff, Tom, Andrew
 
