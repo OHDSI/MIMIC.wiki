@@ -1,5 +1,13 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, January 18, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Andrew
+- Mik organizes a meeting with Vojtech and Andrew to discuss the publication
+- Waveform Harddisk still not shipped to Manlik
+- Tom imports the MIMIC Demo OMOP CDM to the PhysioNet BigQuery
+- The 3rd iteration of the MIMIC full ETL is reviewed for areas that need fine tuning
+- Odysseus might be able to host a full MIMIC IV OMOP CDM with Atlas access as long as Google credits are available. Users will be allowed following PhysioNet certification and only by specific request.
+
 ## Monday, January 4, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Jeff, Tom, Andrew, Vojtech
 
