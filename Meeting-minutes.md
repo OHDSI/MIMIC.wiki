@@ -1,10 +1,10 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Thursday, January 21, 2021 - PhysioNet publication discussion
-- Consult with Nicolas Paris and Alistair Johnson for authorship in the PN publication
+- Consult with Nicolas Paris, Adrien Parrot and Alistair Johnson for authorship in the PN publication
 - Central notes / draft document will be used to compile all additional sections
 - as a rule: explain all acronyms in the documentation (e.g. Google Storage (GS) bucket)
-- 
+- Export Achilles results tables to csv (demo)
 
 ## Monday, January 18, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew
