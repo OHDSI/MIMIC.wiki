@@ -2,14 +2,14 @@ This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, January 25, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew
-- some mismappings to be fixed (wrong fluid), *Gigi* helps us! 
-- specimen id with labevents - figure out logic and where it links to (to support even better mapping) *Mik*
+- some mismappings to be fixed (wrong fluid), **Gigi** helps us! 
+- specimen id with labevents - figure out logic and where it links to (to support even better mapping) **Mik**
 - Achilles results preferably to be exported to JSON so it can be used with AchillesWeb
 - Achilles csv export still required
 - 4th iteration of ETL in process, after fixing above mentioned mismappings
 - Waveform ETL integration in process
 - Waveform processing documentation and quality assessment approaches have to be discussed (and added to github)
-- Publication: *Andrew and Mik* support Vojtech, Manlik's waveform processing chapter would have to be added
+- Publication: **Andrew and Mik** support Vojtech, Manlik's waveform processing chapter would have to be added
   => deadline for feedback (Demo version): February 4th - submission date: February 5th (placeholders [link to wiki page] for incomplete parts)
 - Co-Authors for PhysioNet publication, possible future publication outside PhysioNet (Symposium / Applied Medical Informatics)?
 - separate publication with a focus on the Waveform and its integration?
