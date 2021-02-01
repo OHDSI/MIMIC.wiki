@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, February 01, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom, Jeff
+- latest ETL: better mapping rate for measurements, visits for events without hadm_id, visit detail entries for (added) waveform entries: 4 random patients, created folders, assigned waveforms and waveform measurements => identification of patient from waveform to be investigated (**Manlik**)
+- plan: introduce improved mappings from Gigi (thanks!), improve some visit concepts and other minor issues, extract more information from pharmacy tables (call Jeff for help if difficult), produce documentation (specifications, github), work on publication
+- PhysioNet publication: introduce Waveforms or reserve for a separate publication? "MIMIC IV linked waveforms"?
+- trending data now available in MIMIC IV waveforms, potentially easier to convert to OMOP measurements? **Manlik** investigates options.
+- Andrew calls for inviting Paul Nagy (Johns Hopkins Precision Medicine) to Wednesday waveform call - eager to see current process
+- Tom to import Demo OMOP CDM to PhysioNet
+- Previous / current use of MIMIC for educational and research purposes? 
+
 ## Monday, January 25, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew
 - some mismappings to be fixed (wrong fluid), **Gigi** helps us! 
