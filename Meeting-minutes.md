@@ -1,5 +1,23 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, February 08, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom
+- waveforms => Trending data creates huge dataload (one patient, one waveform from bedside monitor: 112MB of data resulting in > 1 million lines)
+- define waveform strategies in more detail: when and what to filter, how to reduce data, extract only selected meaningful data
+- waveform samples:
+* do one trial case and create measurement table entries from a recording with a limited timeframe, to be able to test / demonstrate a "high resolution" data replication into OMOP
+* link one regular 3 lead ECG wfdb file with extraction of some structured information (e.g. QT interval)
+* link one Respiration waveform wfdb file with extraction of some structured information (e.g. RR)
+- where to keep the resolution rate / "chunk size" / "reduction to mean" information: keep in visit_detail_source_value?
+* "123" for regular wfdb link, "123.csv" for trending data file, "123|25.6"
+* alternative: create observation record (linked to visit detail) to hold this metadata information => is this within the conventions currently in place for OMOP? *Andrew*: discuss best practice around waveform reduction / extraction with Rishi, Ben, Rai Winslow 
+- *Tom* to follow up on the csv import of the demo CDM (following publication)
+- *Tom* to clarify the interaction between pharmacy and prescription table and the meaning of "Send Vial"
+- EMA table (electronic Medication Administration record) was not yet processed (too hard to parse / records might need aggregation / mostly infusion drugs?), more detailed documentation from Alistair?
+- *Mik* highlights source tables (and the omission of them) in the specifications document.
+- PhysioNet OMOP CDM will have to be accessed through a separate "billing project / account" (CoLab?)
+- full MIMIC IV OMOP CDM to be pulled from Odysseus to PhysioNet (*Mik* to clarify possible ways to do that)
+
 ## Monday, February 01, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom, Jeff
 - latest ETL: better mapping rate for measurements, visits for events without hadm_id, visit detail entries for (added) waveform entries: 4 random patients, created folders, assigned waveforms and waveform measurements => identification of patient from waveform to be investigated (**Manlik**)
