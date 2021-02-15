@@ -1,5 +1,25 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+
+## Monday, February 15, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Anna, Gigi, Andrew, Vojtech
+- Waveforms - 3 sample implementations:
+  1) mass data with 8k rows from 11 richest days in Manlik's big file, 
+  2) the summarized 5-min intervals data, 
+  3) tiny portion of trending data, where approximation method is 'None'
+- waveforms - Manlik sent 5 more processed waveform measurements - to be used in ETL; Manlik provides some matching sample XMLs (not too large)
+- waveforms - use observations to store metadata per individual waveform / visit_detail? => ask Christian / Claire (**Mik**)
+- postulate extension of the OMOP CDM to accomodate large objects and metadata for those (publication)
+- higher frequency "lost drugs" added (e.g. send vial)
+- ETL and custom mapping approximates 97% completeness
+- Vojtech: Gigi to be added to PhysioNet project, github release to support the Demo PhysioNet submission, 
+- definition of release: 
+  1) github - represents a milestone, accompanied by providing material (e.g. Demo OMOP CDM as csv) - **Mik** evaluates the github release function
+  2) documentation - ETL description, waveform processing and model, point out current status (e.g. delta to a full MIMIC IV Database)
+- release the current status (as built for the Demo submission) as v.1.0
+- what is missing for v.1.1: finalized ETL, ETL documentation, Waveform POC and documentation, Test Plan => declare 
+- how to organize the MIMIC github going forward (e.g. control merging branches etc.)?
+
 ## Monday, February 08, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew, Tom
 - waveforms => Trending data creates huge dataload (one patient, one waveform from bedside monitor: 112MB of data resulting in > 1 million lines)
