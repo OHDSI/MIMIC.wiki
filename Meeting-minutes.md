@@ -1,5 +1,18 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, February 22, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Gigi, Andrew, Tom, Vojtech
+- Christian Reich opposes use of visit detail for waveform linking
+  1) For the POC remain with the chosen model
+  2) introduce a new model that represents a link to an external object (biosignal data, imaging data) and also connects to derived information, e.g. measurements
+  3) use fact relationship to represent links between waveform / image source (e.g. as observation or procedure) and other objects
+- standard concepts in visit domain underrepresent department information (e.g. Neurology) => 
+  a) workaround by capturing information separately 
+  b) introduce (new) standard visit concepts [Forum] -> **Mik**
+- age calculation could be wrong (age at first observation between -1 and +1) - anchor age at first admission, then compute age at later admissions
+- Number of persons: 340.02k - taken from core, but maybe not been passing through ICU (but only hosp, ED) => we have probably taken all patients, not only ICU (see condition: single live birth, medications: newborn vitamins) => Tom follows up on documentation what set of patients is in MIMIC (and where)
+- schedule Atlas session to create concept sets and analyze cohorts, **Mik** sends doodle
+- once UAT passed, give demo / presentation to PhysioNet lab staff
 
 ## Monday, February 15, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Anna, Gigi, Andrew, Vojtech
