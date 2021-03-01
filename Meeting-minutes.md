@@ -1,6 +1,7 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, March 1, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Gigi, Andrew, Tom, Jeff
 - Remove Waveform discussion from Demo submission v1.0 and add it back with v1.1
 - add to the Demo submission as indicated in the [central](https://docs.google.com/document/d/1PkKCbTrK2RMy8aR-UkkoRK2JxLaieEHD8Rm4VQeTSG0/edit) notes document
 - Atlas session, rescheduling
