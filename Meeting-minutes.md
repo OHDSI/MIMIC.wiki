@@ -1,5 +1,13 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, March 1, 2021 - Weekly requirements meeting
+- Remove Waveform discussion from Demo submission v1.0 and add it back with v1.1
+- add to the Demo submission as indicated in the [central](https://docs.google.com/document/d/1PkKCbTrK2RMy8aR-UkkoRK2JxLaieEHD8Rm4VQeTSG0/edit) notes document
+- Atlas session, rescheduling
+- review Manlik's SignalMethod document (add comments to PDF): Mik, Vojtech, Tom - deadline March 8th!
+- pick up conversation with the CDM team about: visit concepts, linking to an external object (file, binary), dose_era information derived from flow rate information / administered dose or volume => use cases
+- Age calculation: difference between MIMIC III and [IV](https://mimic-iv.mit.edu/docs/datasets/core/patients/)? See [also](https://physionet.org/content/mimiciv/0.4/).
+
 ## Monday, February 22, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Gigi, Andrew, Tom, Vojtech
 - Christian Reich opposes use of visit detail for waveform linking
