@@ -3,6 +3,7 @@ This is a collection of meeting minutes. Latest entries are in the top.
 ## Monday, March 8, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Tom, Jeff
 - schedule time with Vojtech to complete submission => **Mik**
+- Manlik's SignalMethod Document: send a list of vitals codes of interest to Tom for clear definitions => **Manlik** (@manlik-brownsrdr)
 - eventually use "news panel" at PhysioNet to collect community feedback
 - provide access to Odysseus ATLAS: Tom, Alistair, Manlik, 
 - Albert Einstein Sao Paolo - Adriano Perreira? Convert ICU data to OMOP - can share 100 patients (Cerner Millennium EHR?), review MIMIC github, maybe try the EHR workgroup / Melanie Philofsky, include Andrew & Robert Miller 
