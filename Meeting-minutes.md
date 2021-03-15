@@ -1,5 +1,13 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, March 15, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Tom, Gigi, Anna
+- Manlik to provide delta for vitals mapping
+- Reproduce IAC setup and reconnect with Alistair (Mik to team up with Andrew and Gigi + student)
+  (sql code can be found [here](https://github.com/alistairewj/mimic-iv-aline-study/tree/master/sql))
+- try to sign on to the Atlas [instance](https://atlas-gcp.odysseusinc.com/): after first successful sign on, the authorizations can be granted
+- Mik to drive submission with Vojtech
+
 ## Monday, March 8, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Tom, Jeff
 - schedule time with Vojtech to complete submission => **Mik**
