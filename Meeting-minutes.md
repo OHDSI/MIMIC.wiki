@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, March 22, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Vojtech, Gigi, Anna
+- Keeping the MIMIC to OMOP initiative alive:
+   - Waveform related efforts: e.g. Roux Inst., OHDSI Cardiology WG (maybe lead by Chan / Korea)? => initiate CDM extension?
+   - Post Acute CoViD sequelae, possible grant
+   - Engage with PhysioNet community (revive the OMOP lab), Northeastern, provide an ongoing platform for people to work with OMOP'ed MIMIC data (let's not forget: MIMIC authorizations limited by PhysioNet credentialing), educate PN about a possible extension of reach for their data use
+- finalizing documentation: review ETL specs, then publish in github
+- add to the readme, how (future) contributions will be handled 
+- present the results at an OHDSI community call, invite PhysioNet to participate
+
 ## Monday, March 15, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Tom, Gigi, Anna
 - Manlik to provide delta for vitals mapping
