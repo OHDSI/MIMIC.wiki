@@ -1,5 +1,19 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, March 29, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Anna, Tom, Jeff
+- drive future replacement of the visit detail solution for linking objects (waveforms, images, ...)
+   - meet with Christian to find common ground
+   - additional linking information in each measurement source value field?
+- visit types to best indicate specialties in (intensive) care / provider / care site
+   - discussion with Christian / Claire to define best approach
+- dose era discussion: how to represent flow rates and administered dose over time
+   - how to observe existing conventions vs. conventional multi-day use of dose era?
+   - type concepts: more refined source types for drug administration and waveform data (trending vs. high res)
+- make use of qualifiers to indicate MEAN / AVERAGE as data reduction method - how to use observations vs. measurements (> CDM) here?
+* TODO: Mik/Andrew to complete submission work, Vojtech to finalize next week
+* Wednesday March 31st, 9am: reproduce IAC paper in ATLAS (record session!)
+
 ## Monday, March 22, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Vojtech, Gigi, Anna
 - Keeping the MIMIC to OMOP initiative alive:
