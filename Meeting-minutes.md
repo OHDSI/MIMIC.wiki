@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, April 12, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Anna, Tom, Jeff
+- Exploring improvements around custom mapping: increase amount of unmapped items (chartevents)
+- create crosswalk for itemid and concept ID mappings (versioned) including human readable names => Anna
+- include input / outputevents: Jeff's Team provides itemid to Concept IDs mappings from previous work around Sepsis
+  Tom to look up relevant itemids for fluid balance <> make sure to identify the best place for iv meds and flow rates combined with eMAR/detail
+- Team up with Clem McDonald to improve itemid / LOINC mapping between both projects 
+- strategy for submission of Demo and Full MIMIC IV conversion: keep them together, proceed to viable version asap
+
 ## Monday, March 29, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Tom, Jeff
 - drive future replacement of the visit detail solution for linking objects (waveforms, images, ...)
