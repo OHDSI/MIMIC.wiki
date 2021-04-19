@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, April 19, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Anna, Tom, Gigi
+- chartevents had been omitted in earlier logic, will now be included and itemid's preserved in the process
+- duplicates between chartevents and other source tables
+  * vitals (e.g. Blood pressure), lab results (POC vs. central lab) => _Tom_ provided [link](https://people.csail.mit.edu/psz/docs/big.nb.html)
+- include nursing documentation? (e.g. device exposure, assessments?) => is there demand?
+- previously used concepts of interest => _Tom_ suggests to look at the [code repository](https://github.com/MIT-LCP/mimic-code/tree/master/concepts) and pull itemids that are in use -> Tom tries to pull itemids
+- input / outputevents: priority itemids can be provided by Tom in the near future to build fluid balance information
+- immediate plan: provide a new ETL including chartevents, resume UAT (tentatively 10am ET, Thursday 29th)
+
 ## Monday, April 12, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Tom, Jeff
 - Exploring improvements around custom mapping: increase amount of unmapped items (chartevents)
