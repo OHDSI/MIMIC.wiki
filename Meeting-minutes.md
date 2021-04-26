@@ -1,5 +1,16 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, April 26, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Anna, Tom, Gigi, Vojtech
+- include unknown mappings by mapping to 0 / itself => create 2 billion concepts for itemid entries for all source concepts?
+  * create a full representation of MIMIC content in OMOP CDM
+  * create non mapped entries as non-standard?
+- discuss submission for full conversion
+- DQD vs. "metrics"? (Mik to discuss with Anna a format for publishing the metrics report)
+- go into more detailed explanation of mapping approach (2 billion for itemids, mapped to standard / percentage of non mapped entries)
+- Jeff provided input/outputevent itemids (of importance) => Mik to review possibility to include fluid balance information
+- body temperature in Fahrenheit and Celsius: convert to unit "Fahrenheit" or "Celsius"? => reserve the conversion step for this and more units by making use of a future OHDSI infrastructure for unit harmonization... / align with NIH (Clem McDonald) in LOINC & Unit harmonization
+
 ## Monday, April 19, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Tom, Gigi
 - chartevents had been omitted in earlier logic, will now be included and itemid's preserved in the process
