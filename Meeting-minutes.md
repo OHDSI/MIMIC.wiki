@@ -1,6 +1,6 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
-## Monday, April 26, 2021 - Weekly requirements meeting
+## Monday, May 3, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Vojtech, Tom
 - mapping approach: 
   * phase 1: use what we have now (curated mappings)
