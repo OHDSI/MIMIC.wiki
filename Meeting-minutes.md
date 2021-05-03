@@ -1,9 +1,24 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, April 26, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Anna, Vojtech, Tom
+- mapping approach: 
+  * phase 1: use what we have now (curated mappings)
+  * phase 2: check against itemids that had been previously used in research (Sicheng's file) and add what is missing
+  * phase 3: create 2-billion concepts (non standard) waiting for volunteers to pick up and continue our mapping work
+    => mark / leave out items that are definitely out of scope?
+    - use additional information such as datatype (flag, string, int...) to identify meaning of MIMIC concepts
+    - get context / permissable values for each itemid of interest => add 5 top **ranked** entries as additional columns
+    - provide flags like "ambiguous" / "irrelevant" / ...
+- provide extended mapping information for chartevents and labevents
+  * include artifacts and process definition in helping define a "best practice" mapping step
+- demo and full MIMIC ETL done, some issues with Achilles (SQL-Renderer)
+- [demo / full submission draft](https://docs.google.com/document/d/1PkKCbTrK2RMy8aR-UkkoRK2JxLaieEHD8Rm4VQeTSG0/edit): Mik and Andrew take one last look at it for the demo submission, Vojtech presses the submit button tomorrow
+
+## Monday, April 26, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Tom, Gigi, Vojtech
 - include unknown mappings by mapping to 0 / itself => create 2 billion concepts for itemid entries for all source concepts?
-  * create a full representation of MIMIC content in OMOP CDM
+  * create a full representation of MIMIC content in OMOP CDM?
   * create non mapped entries as non-standard?
 - discuss submission for full conversion
 - DQD vs. "metrics"? (Mik to discuss with Anna a format for publishing the metrics report)
