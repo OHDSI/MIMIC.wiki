@@ -1,5 +1,17 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, May 10, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Tom, Sicheng, Gigi
+- mapping improvements in progress
+- extended mapping information for chartevents and labevents => build a best practice guideline for approaching a mapping exercise around measurements...
+- submission progress - Mik checks again with Vojtech
+- UAT tentatively next week: Monday, Tuesday, Wednesday (review Tom's [example](https://physionet.org/content/bhi-2018-challenge/1.0/)) / Sicheng to join the UAT
+- Revise documentation artifacts for use on github => **Mik**
+  * Tailor documentation for OHDSI community as well as MIMIC community
+  * Introduce people interested in ETL to OMOP and analysis of Intensive care data to the model
+- Later to be defined: Examples for Characterization, Prediction, Population Level Estimation => point out benefits as well as limits
+- PhysioNet plans to extend into multi-center studies? (via OMOP-CDM?)
+
 ## Monday, May 3, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Vojtech, Tom
 - mapping approach: 
