@@ -1,5 +1,22 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, May 17, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Sicheng, Gigi, Anna, Vojtech
+- mapping improvements still in progress, now with better material! (**Mik**)
+- where to maintain more user-facing documentation:
+  * wiki
+  * readme.md files (Markdown)
+  * github pages (Markdown)
+  * [read the docs](https://readthedocs.org/)
+- PhysioNet submission v.1 re-submitted
+- Create a draft document for best practice guideline
+- UAT (next try) on the following Wednesday
+- Publication strategy: 
+  * OHDSI symposium: prepare a submission
+  * papers targetting technical approach / feasibility (ICU dataset, OHDSI research tools, BigQuery as platform...)?
+- Explore PhysioNet's motivation for OMOP CDM (**Tom** to send a brief definition)
+- return to waveform integration implementation: CDM extension, plans / research opportunities (Elsevier's BioInformatics?)
+
 ## Monday, May 10, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Tom, Sicheng, Gigi
 - mapping improvements in progress
@@ -10,7 +27,7 @@ Attendees - Manlik, Mik, Andrew, Tom, Sicheng, Gigi
   * Tailor documentation for OHDSI community as well as MIMIC community
   * Introduce people interested in ETL to OMOP and analysis of Intensive care data to the model
 - Later to be defined: Examples for Characterization, Prediction, Population Level Estimation => point out benefits as well as limits
-- PhysioNet plans to extend into multi-center studies? (via OMOP-CDM?)
+- PhysioNet plans to extend into multi-center studies? (via OMOP-CDM?) 
 
 ## Monday, May 3, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Anna, Vojtech, Tom
