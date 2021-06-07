@@ -1,5 +1,26 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 7, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Andrew, Sicheng, Gigi, Tom, Vojtech
+- PhysioNet publication in progress
+- OHDSI Symposium submission? (focus: collaboration between research communities; advantages / disadvantages of respective approach)
+- Funding sources to continue working on completion of UAT...
+  * standing up an ATLAS at Tufts or UF and host a local copy (create a csv export from BQ)
+- pull MIMIC IV full (and Demo) to PhysioNet
+- UAT @ PhysioNet: invite Leo Celi (**Tom**)
+- inputevents still need to be made accessible for the OMOP CDM conversion of drug exposures
+  * possible duplication with prescription / pharmacy / emar tables
+- MIMIC IV web site: provide more background about source of data in the MIMIC IV structures
+- DQUEEN - data source description, information loss 
+- documentation to be completed for current status of MIMIC2OMOP: 
+  * ETL description, add latest changes (e.g. itemid preservation)
+  * waveform alignment
+- paired team approach: one PhysioNet, one OHDSI user - trying to use the OMOP CDM for "a regular scientific task" they have been doing before
+- invite Melanie P. to assess the completeness, usefulness and source to target approaches?
+- release v.0.9 (with the known issue of missing inputevents)?
+- next meeting: Jeff introduces MJ Gellada to present some of his work around MIMIC III to OMOP
+- run the csv import of the Demo CDM (Tom + Mik)
+
 ## Monday, May 17, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Sicheng, Gigi, Anna, Vojtech
 - mapping improvements still in progress, now with better material! (**Mik**)
