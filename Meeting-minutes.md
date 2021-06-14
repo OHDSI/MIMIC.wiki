@@ -1,5 +1,17 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 14, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Gigi, Tom, MJ, Jeff
+- MJ presenting his work (the recording is [here](https://odysseusinc.zoom.us/rec/share/IJqPhJruIlr6uJypjs3fZFFUBtoUTMGNdgzt8vjN9biFfGB8o-qt1bvNLuCt6gsT.XkSDAQmxtkZ-h5FK), pw = k$fR4BL^) => **partition** (on person id, how would this be applied to other databases such as postgre?, queries can become smaller and cheaper), **outputevents 2 measurements**, **automatic separation** between staging and final dataset 
+- MJ reproduced (and improved) the full cycle of MIMIC ETL => obstacles: Python coding needs more structure, jumping between files was unclear (can we sort the files by name to indicate sequence?,  put a readme in every directory such as scripts)
+- MJ tries to point out possible options where to improve guidance / make suggestions how to improve coding:
+  * making things more modular
+  * implement error handling
+- Existing BigQuery performance improvements in standard MIMIC?
+- pip install the python scripts? (requires creating a real package to be hosted at pypi)
+- Jeff showed automatic generation of function specific documentation from comments into SphinxDocs, could maybe be done in a similar way with generating documentation in readthedocs
+- How could the Rabbit-in-Hat ETL test framework (R) be employed for unit testing? => **[Andrew](http://ohdsi.github.io/WhiteRabbit/riah_test_framework.html)** 
+
 ## Monday, June 7, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Andrew, Sicheng, Gigi, Tom, Vojtech
 - PhysioNet publication in progress
@@ -18,7 +30,7 @@ Attendees - Manlik, Mik, Andrew, Sicheng, Gigi, Tom, Vojtech
 - paired team approach: one PhysioNet, one OHDSI user - trying to use the OMOP CDM for "a regular scientific task" they have been doing before
 - invite Melanie P. to assess the completeness, usefulness and source to target approaches?
 - release v.0.9 (with the known issue of missing inputevents)?
-- next meeting: Jeff introduces MJ Gellada to present some of his work around MIMIC III to OMOP
+- next meeting: Jeff introduces MJ Gellada to present some of his work around MIMIC IV to OMOP
 - run the csv import of the Demo CDM (Tom + Mik)
 
 ## Monday, May 17, 2021 - Weekly requirements meeting
