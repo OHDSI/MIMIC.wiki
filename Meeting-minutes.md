@@ -1,7 +1,7 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, June 14, 2021 - Weekly requirements meeting
-Attendees - Manlik, Mik, Gigi, Tom, MJ, Jeff
+Attendees - Manlik, Mik, Gigi, Tom, MJ, Jeff, Andrew
 - MJ presenting his work (the recording is [here](https://odysseusinc.zoom.us/rec/share/IJqPhJruIlr6uJypjs3fZFFUBtoUTMGNdgzt8vjN9biFfGB8o-qt1bvNLuCt6gsT.XkSDAQmxtkZ-h5FK), pw = k$fR4BL^) => **partition** (on person id, how would this be applied to other databases such as postgre?, queries can become smaller and cheaper), **outputevents 2 measurements**, **automatic separation** between staging and final dataset 
 - MJ reproduced (and improved) the full cycle of MIMIC ETL => obstacles: Python coding needs more structure, jumping between files was unclear (can we sort the files by name to indicate sequence?,  put a readme in every directory such as scripts)
 - MJ tries to point out possible options where to improve guidance / make suggestions how to improve coding:
