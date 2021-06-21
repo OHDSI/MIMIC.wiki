@@ -2,7 +2,7 @@ This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, June 21, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Gigi, Tom, Andrew, Jeff, Sicheng, Brian (welcome!)
-- [https://docs.google.com/document/d/1b54naw16F31ABTT4Iw81Bpjg7NWIlqk8/edit](submission, working copy) has been made for the OHDSI symposium
+- [submission, working copy](https://docs.google.com/document/d/1b54naw16F31ABTT4Iw81Bpjg7NWIlqk8/edit) has been made for the OHDSI symposium
 - UAT: resuscitate Odysseus ATLAS with a little bit of funding and / or host local ATLAS: transfer entire CDM content to PhysioNet BigQuery or create csv directly from Odysseus GCP / download content from PhysioNet / observe access restrictions locally
   * **Mik** to create access for Tom to Odysseus dataset, Tom can pull the data to the PhysioNet instance
   * **Mik** to check with Anna about current waveform representation (do we need more tables?)
