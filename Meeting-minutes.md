@@ -1,5 +1,18 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 21, 2021 - Weekly requirements meeting
+Attendees - Manlik, Mik, Gigi, Tom, Andrew, Jeff, Sicheng, Brian (welcome!)
+- [https://docs.google.com/document/d/1b54naw16F31ABTT4Iw81Bpjg7NWIlqk8/edit](submission, working copy) has been made for the OHDSI symposium
+- UAT: resuscitate Odysseus ATLAS with a little bit of funding and / or host local ATLAS: transfer entire CDM content to PhysioNet BigQuery or create csv directly from Odysseus GCP / download content from PhysioNet / observe access restrictions locally
+  * **Mik** to create access for Tom to Odysseus dataset, Tom can pull the data to the PhysioNet instance
+  * **Mik** to check with Anna about current waveform representation (do we need more tables?)
+- after UAT is closed, prepare full availability of ETL logic (so that the whole process can be reproduced elsewhere) as well as content 
+- waveform: currently only selected samples, trending data is around 1TB of data (csv format) => convert to a separate table in BigQuery / PhysioNet, actual signal information much more (around 16TB, in 10min chunks, XML format, gzipped)
+  * check with Anna about trending data format previously used
+  * move trending data to a server at Tufts
+- Clem McDonald: vocabulary changes, maybe waveform related data? => **Tom** facilitates meeting, Jun-25, 9am ET?
+- discuss next time: how to involve non-MIMIC ICU data holders and discuss their particular questions / invite them to work with the OMOP CDM variant?
+
 ## Monday, June 14, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Gigi, Tom, MJ, Jeff, Andrew
 - MJ presenting his work (the recording is [here](https://odysseusinc.zoom.us/rec/share/IJqPhJruIlr6uJypjs3fZFFUBtoUTMGNdgzt8vjN9biFfGB8o-qt1bvNLuCt6gsT.XkSDAQmxtkZ-h5FK), pw = k$fR4BL^) => **partition** (on person id, how would this be applied to other databases such as postgre?, queries can become smaller and cheaper), **outputevents 2 measurements**, **automatic separation** between staging and final dataset 
