@@ -1,5 +1,27 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 28, 2021 - Weekly requirements meeting
+Attendees - Mik, Gigi, Tom, Andrew, Jeff, Brian
+- next meeting to be skipped (national holiday)
+- 2K USD would keep Odysseus ATLAS running for 4 months: Andrew and Jeff look for respective funding / maybe split
+- vacation period:
+  * Mik: July 12 - July 30
+  * Andrew: Aug 1 - Aug 17
+  * Tom: (some parental leave in September)
+  * Gigi: mid August
+  * Jeff: a good part of July, one week offsite in August
+- encourage people to run tests (!) on the PhysioNet Demo OMOP CDM?
+- highlight the "beta" status of the current publication => news items / associated with project - **Tom**
+  "early development version, comments / feedback welcome, testing is underway, new version is planned"
+- commence UAT once ATLAS is back: perform UAT during regular weekly meeting
+- once UAT is completed, switch the meeting to biweekly
+- NIH/Clem McDonald & Regenstrief: derived waveform features to become new LOINC concepts 
+  * start with already known WF features without a proper target in LOINC to prepare a submission to Regenstrief? => **Manlik** to investigate for more candidates, maybe 15-20 to start with?
+  * establish a process for new waveform extracted features to become standardized terms (e.g. LOINC), e.g. what are the criteria supporting a selection as a candidate?
+  * investigate the role of Machine Learning in the discovery of unknown features? => compare waveforms for patients with similar clinical data?
+    sample use case: Patients having developed Afib => review/compare all previous EKGs to find possible predictors...
+- github collaboration for outside users: conventions / desired interaction to be defined - reviewer / actual person to be named, time required for this is obviously depending on frequency of use and number of requests 
+
 ## Monday, June 21, 2021 - Weekly requirements meeting
 Attendees - Manlik, Mik, Gigi, Tom, Andrew, Jeff, Sicheng, Brian (welcome!)
 - [submission, working copy](https://docs.google.com/document/d/1b54naw16F31ABTT4Iw81Bpjg7NWIlqk8/edit) has been made for the OHDSI symposium
