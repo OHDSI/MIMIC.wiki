@@ -1,5 +1,10 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, July 12, 2021 - Weekly requirements meeting
+Attendees - Tom, Gigi, Manlik, Brian, Sicheng, Vojtech
+- Vojtech: downloaded data from the PhysioNet demo project. Had some difficulty importing data into SQLite with "Andromeda" due to handling of dates. Looking into it.
+- Tom: should make a note on the MIT-LCP MIMIC-III [OMOP GitHub repository](https://github.com/MIT-LCP/mimic-omop) to let people know about the new MIMIC-IV transform.
+
 ## Monday, June 28, 2021 - Weekly requirements meeting
 Attendees - Mik, Gigi, Tom, Andrew, Jeff, Brian
 - next meeting to be skipped (national holiday)
