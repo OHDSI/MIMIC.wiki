@@ -1,5 +1,19 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, August 2, 2021 - Weekly requirements meeting
+Attendees - Tom, Gigi, Manlik, Brian, Mik, Jeff
+- MIMIC poster for OHDSI symposium has been accepted
+- Funding for ATLAS (4 months) can be provided by Jeff
+- last meeting was about opportunities for more OHDSI / PhysioNet collaboration (Tom provides minutes)
+- Gregory Mason from UCLA inquired about representation of pulse oximetry waveforms in the ED portion of MIMIC IV => should be able to extract this information from a well processed OMOP CDM (visits in ED and visit details with pulse oximetry measurements).
+- UAT reloaded: Mik to check with Greg on ATLAS availability timeline, then schedule time with Gigi, Tom, Jeff, Andrew to re-start the UAT as planned earlier, separate step to review waveform representation with Manlik, compile a report (including Achilles, DQD and actual ATLAS UAT results).
+- Manlik has processed around 40% of the waveform data (10 minute segments), normalizing values. Up to now the size is about 8 TB of data. This does not include png images of the waveform (which would double the size). => On the fly rendering from existing XML format? Manlik could provide a java library for building a (web-)tool.
+- Trending data (converted to mapped OMOP csv format) processing is completed. Tools exist to create averaging values out of the now high-frequency trending data (e.g. measurement every other minute).
+- MJ to contribute his improvements to a separate branch. Anna to review and merge. 
+
+on leave
+- Jeff: 16 + 23 August
+
 ## Monday, July 12, 2021 - Weekly requirements meeting
 Attendees - Tom, Gigi, Manlik, Brian, Sicheng, Vojtech
 - Vojtech: downloaded data from the PhysioNet demo project. Had some difficulty importing data into SQLite with "Andromeda" due to handling of dates. Looking into it.
