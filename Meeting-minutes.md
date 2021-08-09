@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, August 9, 2021 - Weekly requirements meeting
+Attendees - Gigi, Manlik, Mik, Jeff
+- funding can probably be provided soon (administrative steps)
+- let's try re-starting UAT this week
+- no waveforms for ED patients
+- start preparing poster for OHDSI symposium based on UAT results and overall findings
+
+Gigi away 22-26.08.
+
 ## Monday, August 2, 2021 - Weekly requirements meeting
 Attendees - Tom, Gigi, Manlik, Brian, Mik, Jeff
 - MIMIC poster for OHDSI symposium has been accepted
