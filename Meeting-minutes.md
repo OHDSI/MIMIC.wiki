@@ -1,5 +1,17 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, August 16, 2021 - Weekly requirements meeting
+Attendees - Gigi, Manlik, Mik, Sicheng, Anna
+- Atlas back online
+- UAT to be scheduled / continued: Wednesday Aug 18, 10-12
+- OHDSI poster to be started / reviewed
+- drug representation (e.g. for sympathomimetics) low because **inputevents** not used for that. However, there is only little overlap with the prescriptions / pharmacy tables from the hosp module. We are therefore missing the majority of medication events for ICU patients => focus on converting the 4 top sympathomimetics from inputevents, later extend to more medication...
+- 340000 patients in DB, only a part of it are ICU patients => find number of patients with **actual ICU stay** (Anna) / how is it represented in the current OMOP CDM? visits?
+- Sicheng: in MIMIC look up table icustay to identify ICU patients (hadmid)
+- waveform processing is ongoing, amount of data is massive and transformation of extracted values to actual measurements would most probably exceed the OMOP CDM capabilities
+- POC in waveform extraction is done for 4 patients and varying numbers of actual measurements
+- data reduction / aggregation algorithms to process resolution of measurements (e.g. besides a regular period such as 1 hour, only produce a new measurement if there is a substantial value difference, maybe if > 20%)
+
 ## Monday, August 9, 2021 - Weekly requirements meeting
 Attendees - Gigi, Manlik, Mik, Jeff
 - funding can probably be provided soon (administrative steps)
