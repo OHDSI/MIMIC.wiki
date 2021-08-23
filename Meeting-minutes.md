@@ -1,5 +1,12 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, August 23, 2021 - Weekly requirements meeting
+- Ben Moody is preparing a public release of the MIMIC IV waveforms; additional different format, adopting Manlik's approach (xml) => timeline unknown at this point
+- Ben and Manlik to meet to discuss possible collaboration steps / save time and effort? => Manlik reaches out to Ben (cc Tom)
+- inputevents can unfortunately not be processed at that time because of lack of resources
+- put together open issue list for continuation / follow-up project / effort estimation
+- Mik to double check mapping status of itemids as of Sicheng's files => prepare for additional UAT steps
+
 ## Monday, August 16, 2021 - Weekly requirements meeting
 Attendees - Gigi, Manlik, Mik, Sicheng, Anna
 - Atlas back online
