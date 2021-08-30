@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, August 30, 2021 - Weekly requirements meeting
+Attendees - Gigi, Mik, Brian, Jeff, Tom, Vojtech
+- Ben and Manlik to meet in the near future to discuss collaboration opportunities
+- Mik checked mapping gaps from Sicheng's files: apart from known missing input/outputevents not too many missing
+- UAT: should be continued, Andrew would be useful in this
+- issue list in progress (github issues as a starting point to collect)
+- ETL documentation to go to github 
+- final version of full content on PhysioNet - AVRO files to storage bucket / direct access to Odysseus dataset => import to PhysioNet
+- Vojtech: SQLlite/Andromeda era date problem on import (future date offset?), Vojtech to explore possible solutions
+
 ## Monday, August 23, 2021 - Weekly requirements meeting
 - Ben Moody is preparing a public release of the MIMIC IV waveforms; additional different format, adopting Manlik's approach (xml) => timeline unknown at this point
 - Ben and Manlik to meet to discuss possible collaboration steps / save time and effort? => Manlik reaches out to Ben (cc Tom)
