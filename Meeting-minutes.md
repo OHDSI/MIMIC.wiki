@@ -1,5 +1,18 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, September 13, 2021 - Weekly requirements meeting
+Attendees - Gigi, Mik, Brian, Manlik
+- Symposium poster due the following two days
+- UAT testing to be reinitiated week of Sep 27 (Gigi, Andrew)
+- project to be concluded, Atlas available roughly until christmas time
+- demo and full cdm to be transferred to PhysioNet:
+  - option 1: activate Data Transfer Service and allow access (admin rights) => creates costs
+  - option 2: package **each** table of the dataset into an AVRO file, re-import into a dataset at PhysioNet
+  - other options? Brian will check if we have other easier options
+- Brian / Tom to reach out to Ben and ask about his requirements in regard to collaboration with Manlik
+- Manlik close to reach phase 2: chunks of 10 minutes in XML format, to be fed to the annotation logic, identify segments of data, extract more finely granular data to a separate place / dataset / files?, 
+- Define OMOP CDM - waveform practical use / approach: patient has experienced VTach during a period of time (indicated by very high frequency), link to respective waveform, get to the episode in question through trending data that has been consumed as measurements in the OMOP CDM (with a given resolution), dynamic filter for trending data to increase / decrease resolution depending on variation of values - Manlik researches around that request
+
 ## Monday, August 30, 2021 - Weekly requirements meeting
 Attendees - Gigi, Mik, Brian, Jeff, Tom, Vojtech
 - Ben and Manlik to meet in the near future to discuss collaboration opportunities
