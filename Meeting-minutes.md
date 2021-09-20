@@ -1,5 +1,11 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, September 20, 2021 - Weekly requirements meeting
+Attendees - Gigi, Mik, Brian, Manlik, Tom, Dana
+- Tom has transferred datasets to PhysioNet BQ (TADA!)
+- Ben and Manlik to discuss possible time shift issues in wfdb files, Manlik's approach
+- UAT testing 2 hours Sep 29 - 9:30-11:30 am ET (Gigi and Andrew, hopefully)
+
 ## Monday, September 13, 2021 - Weekly requirements meeting
 Attendees - Gigi, Mik, Brian, Manlik
 - Symposium poster due the following two days
