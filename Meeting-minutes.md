@@ -1,5 +1,17 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, September 27, 2021 - Weekly requirements meeting
+Attendees - Gigi, Mik, Brian, Manlik, Tom, Andrew, Dana, Sicheng
+- UAT testing 2 hours Sep 30 - 3 pm ET (Gigi and Andrew)
+- Publication for full MIMIC to be addressed (Mik & Vojtech)
+- ETL additional documentation to be uploaded
+- Combine Tufts & MIMIC data into an OMOP CDM? => in context of U01 grant "critical"
+- after UAT, switch to bi-weekly or monthly touchpoints to discuss upcoming topics
+- after publication of project, PhysioNet provides access to data (consistency check needed before)
+- other PhysioNet ICU datasets to be transformed to OMOP CDM?
+- Tom to help Ben finalizing the waveform related datasets (date shifts, DST time change events)
+- Andrew shared - critical care data exchange format: [CCDEF](https://ccdef.org/) / [paper](https://iopscience.iop.org/article/10.1088/1361-6579/abfc9b/pdf) / [tooling](https://audata.readthedocs.io/en/latest/), influenced by CHORUS group
+
 ## Monday, September 20, 2021 - Weekly requirements meeting
 Attendees - Gigi, Mik, Brian, Manlik, Tom, Dana
 - Tom has transferred datasets to PhysioNet BQ (TADA!)
