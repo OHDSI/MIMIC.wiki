@@ -1,5 +1,18 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, October 4, 2021 - Bi-Weekly requirements meeting
+Attendees - Mik, Manlik, Andrew
+- change to bi-weekly (starting with this one)
+- UAT testing had to be postponed to this week
+- full PN publication still to be moved forward (Mik)
+- any follow up project opportunities? maybe in context of U01? - 
+- OMOP on FHIR part of U01 (part of ETL as well as querying OMOP from the outside?)
+- CDM proposal for linkage of objects (such as waveforms)
+  - new datatype accomodation beyond the capacity for an OMOP CDM
+  - Manlik: use a two step approach, first identify the cohort patients, then extract the waveform information into a separate (temporary) OMOP CDM for these patients (Andrew does not approve of this approach :-) )
+- CHORUS - what is the benefit of OMOP'ing waveforms? 
+  - how can we preserve feature vector information and keep that information in an OMOP digestible format? (without storing the entire vector raw data)
+
 ## Monday, September 27, 2021 - Weekly requirements meeting
 Attendees - Gigi, Mik, Brian, Manlik, Tom, Andrew, Dana, Sicheng
 - UAT testing 2 hours Sep 30 - 3 pm ET (Gigi and Andrew)
