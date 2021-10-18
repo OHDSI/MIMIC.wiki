@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, October 18, 2021 - Bi-Weekly requirements meeting
+Attendees - Mik, Sicheng, Brian, 
+- UAT had to be cancelled (sigh) due to scheduling conflicts, new time and date to be agreed on (Mik to reach out to Andrew and Gigi)
+- Gigi worked on concept sets to support UAT (fixed an issue with wrong ICD9 Proc mappings in the original)
+- Manlik to complete github waveform tools section
+- Manlik starting the annotation run today => identify every beat / QRS in EKG (and BP) data, generate images, 
+- still no real information exchange between Ben and Manlik established
+- inputevents - what is missing and what has to be done: Mik and Anna write it up!
+
 ## Monday, October 4, 2021 - Bi-Weekly requirements meeting
 Attendees - Mik, Manlik, Andrew
 - change to bi-weekly (starting with this one)
