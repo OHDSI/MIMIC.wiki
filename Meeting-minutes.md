@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 1, 2021 - Bi-Weekly requirements meeting
+Attendees - Mik, Tom, Gigi, Andrew
+- Dana Moukheiber reached out to Anna: source of concept mappings / suggestions for mapping remaining concepts => continue mapping and fine tuning (related to NW University project)
+- UAT continued, stuck a little bit on identifying ICU patients as the first step => Mik reach out to Anna - create guideline about representation of facts in OMOP (e.g. not necessarily use a CPT code but rather a specific visit occurrence)
+  - identify patients on a ventilator
+- Brian Gow to take over responsibility and management of MIMIC at PhysioNet
+- Manlik: annotation process is still ongoing
+- Andrew follows up with Tom: CHORUS group - cross institutional project (waveform related, maybe OMOP transformation), high resolution data "V"
+
 ## Monday, October 18, 2021 - Bi-Weekly requirements meeting
 Attendees - Mik, Sicheng, Brian, 
 - UAT had to be cancelled (sigh) due to scheduling conflicts, new time and date to be agreed on (Mik to reach out to Andrew and Gigi)
