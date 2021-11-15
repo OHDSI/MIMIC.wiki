@@ -1,5 +1,12 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 15, 2021 - Bi-Weekly requirements meeting
+Attendees - Mik, Tom, Andrew, Dana, Sicheng, Abdulrahman, Manlik, Brian
+- visit occurrence can only hold one care site: does source data hold multiple care sites per one "visit" / how does MIMIC hadm_id translate into OMOP visits => it becomes one visit occurrence, a transfer would lead to a new visit detail entry (Atlas cannot deal with visit detail)
+- use mimic_core.transfers and the transfer_id to generate visit occurrence entries (with a care site)?
+- MIMIC team provides clearer explanation of hadm_id vs. transfer_id
+=> stick with current ETL logic, hope for a better ATLAS that can deal with visit_details!
+
 ## Monday, November 1, 2021 - Bi-Weekly requirements meeting
 Attendees - Mik, Tom, Gigi, Andrew
 - Dana Moukheiber reached out to Anna: source of concept mappings / suggestions for mapping remaining concepts => continue mapping and fine tuning (related to NW University project)
