@@ -1,5 +1,12 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, November 29, 2021 - Bi-Weekly requirements meeting
+Attendees - Mik, Tom, Dana, Gigi, Abdulrahman, Anna
+- ventilator start / stop time coding is in the MIMIC [code repository](https://github.com/MIT-LCP/mimic-iv/blob/master/concepts/treatment/ventilation.sql) and could be used to identify durations of ventilation
+- try another UAT with Andrew and Gigi: possible timeslot Monday 6th between 10-14:00 ET
+- Abdulrahman worked on inputevent-medications => great progress, Mik to review
+- Dana and Abdulrahman to review lab event mappings
+
 ## Monday, November 15, 2021 - Bi-Weekly requirements meeting
 Attendees - Mik, Tom, Andrew, Dana, Sicheng, Abdulrahman, Manlik, Brian
 - visit occurrence can only hold one care site: does source data hold multiple care sites per one "visit" / how does MIMIC hadm_id translate into OMOP visits => it becomes one visit occurrence, a transfer would lead to a new visit detail entry (Atlas cannot deal with visit detail)
