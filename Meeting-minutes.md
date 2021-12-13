@@ -1,10 +1,16 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, December 13, 2021 - Bi-Weekly requirements meeting
+Attendees - Mik, Tom, Dana, Gigi, Abdulrahman, Anna
+- inputevent-medications look good, store in mappings in github repository and address code extension to include inputevents (Anna: best approach?, Dana offers help)
+- labevents show a mismatch / shift in d_items: issue #17
+- admission / discharge location: mapped to SNOMED? no, but rather other "OHDSI" standards (review CSV files)
+
 ## Monday, November 29, 2021 - Bi-Weekly requirements meeting
 Attendees - Mik, Tom, Dana, Gigi, Abdulrahman, Anna
 - ventilator start / stop time coding is in the MIMIC [code repository](https://github.com/MIT-LCP/mimic-iv/blob/master/concepts/treatment/ventilation.sql) and could be used to identify durations of ventilation
 - try another UAT with Andrew and Gigi: possible timeslot Monday 6th between 10-14:00 ET
-- Abdulrahman worked on inputevent-medications => great progress, Mik to review
+- Abdulrahman worked on [inputevent-medications](https://docs.google.com/spreadsheets/d/1SIFJWMOsTQaRD-ixCI_EEqxCN8A3JLp3/edit#gid=879106784) => great progress, Mik to review
 - Dana and Abdulrahman to review lab event mappings
 
 ## Monday, November 15, 2021 - Bi-Weekly requirements meeting
