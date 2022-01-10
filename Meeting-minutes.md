@@ -1,7 +1,7 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, January 10, 2022 - Bi-Weekly requirements meeting
-Attendees - Mik, Tom, Dana, Gigi, Abdulrahman, Anna
+Attendees - Mik, Dana, Gigi, Abdulrahman, Anna, Sicheng, Andrew
 - shift in d_items: Dana keeps on analyzing
 - admission / discharge locations: check against domain = visit, also check gcpt_vis_admission for proper domains (some are observation, class location: are they used for care_site?)
 - measurements: Abdulrahman continued reviewing and fixing the mappings, stores results in working folder!
