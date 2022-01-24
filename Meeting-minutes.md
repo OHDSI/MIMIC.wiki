@@ -1,5 +1,11 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, January 24, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Gigi, Abdulrahman, Anna, Tom, Dana
+- run one more ETL with completed / fixed mappings? upload mappings to github after that?
+- Mik would run DQD, Konstantin Achilles
+- mapping efforts: remove LOINC codes from next MIMIC release but limit to d_item / lab_item to target concept mapping... LOINC mappings will be preserved in a "derived" table, LOINC codes coming from the source should be looked at in particular (and preserved with a special flag?)
+
 ## Monday, January 10, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Dana, Gigi, Abdulrahman, Anna, Sicheng, Andrew
 - shift in d_items: Dana keeps on analyzing
