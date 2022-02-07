@@ -1,5 +1,12 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, February 7, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Manlik, Abdulrahman, Anna, Dana
+- LOINC mapping by Abdulrahman is complete, however this is still based on the shifted item_id's
+- Dana and Abdulrahman work together to fix the LOINC mapping table to reflect correct itemids
+- Manlik's waveform signal processing is still ongoing to produce annotations of waveforms
+- Manlik could provide a description of the requirements (hardware, processing time) around the entire process
+
 ## Monday, January 24, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Gigi, Abdulrahman, Anna, Tom, Dana
 - run one more ETL with completed / fixed mappings? upload mappings to github after that?
