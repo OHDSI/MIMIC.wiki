@@ -1,5 +1,10 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, February 21, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Gigi, Abdulrahman, Anna
+- item_id's have been shifted again with the latest MIMIC update
+- Abdulrahman clarifies how this can be prevented and provides a fixed list that could be used for another ETL run
+
 ## Monday, February 7, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Manlik, Abdulrahman, Anna, Dana
 - LOINC mapping by Abdulrahman is complete, however this is still based on the shifted item_id's
