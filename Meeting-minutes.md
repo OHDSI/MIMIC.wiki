@@ -1,7 +1,25 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, March 7, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Tom, Dana, Xavier, Manlik
+- mapping with correct item_ids is now available
+- this mapping however is aligned with MIMIC IV v2.0 which is due for release within the next 2 months (Tom to reach out once available)
+- demo and full release may happen at different times
+- A new ETL run makes only sense if both, mapping and new MIMIC version are available.
+- a new version of bio-signal / waveform data is being developed, now linkable to clinical data (by header files with subject id)
+- mimic_derived schema: add more derived mappings inspired from the OMOP conversion such as lab_item to LOINC, medication items to RxNorm
+- eventually include the concepts created by Manlik's waveform extraction and annotation process (Manlik and Dana)
+- consider [SSSOM](https://github.com/mapping-commons/sssom) as a mapping format
+- github repository for [mappings](https://github.com/MIT-LCP/mimic-code/tree/main/mimic-iv/concepts/concept_map) 
+=> action items: ODS - fine tune ETL logic, ingest new mappings, vocabulary refresh, wait for new version / MIT - release new version, collaborate with Manlik on waveform annotation concepts
+
+- Andrew: 
+    I) multi site study (CRITICAL) with ICU data mapped to OMOP CDM, gaps detected that "cannot be mapped" => being collected to inform the community about possible shortcomings, how to bridge both efforts (Andrew / Tom)?  
+   II) create more metadata (and a place for it), e.g. about annotation process to make a difference between automated and manual human annotation
+  III) identification of "relevant" parts of waveform data (epochs) by either other clinical event (e.g. drug exposure) or particular waveform changes (e.g. VT) to help segmenting and eventually reducing size, allowing for higher resolution for interesting parts
+
 ## Monday, February 21, 2022 - Bi-Weekly requirements meeting
-Attendees - Mik, Gigi, Abdulrahman, Anna
+Attendees - Mik, Gigi, Abdulrahman, Anna, Xavier (BCN Hospital Clinic)
 - item_id's have been shifted again with the latest MIMIC update
 - Abdulrahman clarifies how this can be prevented and provides a fixed list that could be used for another ETL run
 
