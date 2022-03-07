@@ -13,10 +13,10 @@ Attendees - Mik, Abdulrahman, Tom, Dana, Xavier, Manlik
 - github repository for [mappings](https://github.com/MIT-LCP/mimic-code/tree/main/mimic-iv/concepts/concept_map) 
 => action items: ODS - fine tune ETL logic, ingest new mappings, vocabulary refresh, wait for new version / MIT - release new version, collaborate with Manlik on waveform annotation concepts
 
-- Andrew: 
-    I) multi site study (CRITICAL) with ICU data mapped to OMOP CDM, gaps detected that "cannot be mapped" => being collected to inform the community about possible shortcomings, how to bridge both efforts (Andrew / Tom)?  
-   II) create more metadata (and a place for it), e.g. about annotation process to make a difference between automated and manual human annotation
-  III) identification of "relevant" parts of waveform data (epochs) by either other clinical event (e.g. drug exposure) or particular waveform changes (e.g. VT) to help segmenting and eventually reducing size, allowing for higher resolution for interesting parts
+more input by Andrew: 
+1. multi site study (CRITICAL) with ICU data mapped to OMOP CDM, gaps detected that "cannot be mapped" => being collected to inform the community about possible shortcomings, how to bridge both efforts (Andrew / Tom)?  
+2. create more metadata (and a place for it), e.g. about annotation process to make a difference between automated and manual human annotation
+3. identification of "relevant" parts of waveform data (epochs) by either other clinical event (e.g. drug exposure) or particular waveform changes (e.g. VT) to help segmenting and eventually reducing size, allowing for higher resolution for interesting parts
 
 ## Monday, February 21, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Gigi, Abdulrahman, Anna, Xavier (BCN Hospital Clinic)
