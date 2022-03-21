@@ -1,6 +1,12 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
 ## Monday, March 7, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Tom, Xavier, Anna, Sicheng
+- MIMIC v2.0 ETA unchanged, work in progress
+- lab item mapping in progress, unmapped items of interest to be identified and mapping to be attempted, later counts could be generated to exclude we have missed any high count item
+- refresh vocabulary with [Synthea script](https://github.com/OHDSI/ETL-Synthea/blob/master/R/LoadVocabFromCsv.r) (preserve 2 billion custom mapping in separate step)
+
+## Monday, March 7, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Tom, Dana, Xavier, Manlik
 - mapping with correct item_ids is now available
 - this mapping however is aligned with MIMIC IV v2.0 which is due for release within the next 2 months (Tom to reach out once available)
