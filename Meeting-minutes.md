@@ -1,6 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
-## Monday, March 7, 2022 - Bi-Weekly requirements meeting
+## Monday, April 4, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Xavier, Dana
+- version 2.0 is now in final review
+- add to remaining mappings: procedures (mainly mapped to SNOMED), chartevents (mapped as measurements to LOINC/SNOMED) 
+- eventually look into "Values Unmapped for chartevents" in G-Drive for "observation style" items
+- outputevents are currently ignored: is there a use case? if so, define priority, map to possible targets (measurements?); maybe determine a couple of valid targets like "urine output", "blood collection output", "surgical drain output", "CSF drainage output", "GI fluids output"...
+- inputevents are not part of the ETL yet, but mapping to medication concepts exists and should be included in the next ETL
+
+
+## Monday, March 21, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Tom, Xavier, Anna, Sicheng
 - MIMIC v2.0 ETA unchanged, work in progress
 - lab item mapping in progress, unmapped items of interest to be identified and mapping to be attempted, later counts could be generated to exclude we have missed any high count item
