@@ -1,5 +1,13 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, May 2, 20022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Tom, Dana
+- version 2.0 still in review
+- mappings are finalized and will be shared by [G-Drive](https://drive.google.com/drive/folders/13B-6MfQJDmNReiloONtTSO7UXcgJyIiu?usp=sharing)
+- **Mik** reviews the final mappings
+- Anna to include mappings in repository and BigQuery, then fire up ETL once version 2.0 is available and use the improved mappings
+- labitems: LOINC codes 99603-3 & 99604-1 are from v 2.72 (not yet OMOP'ed)
+
 ## Monday, April 4, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Xavier, Dana
 - version 2.0 is now in final review
