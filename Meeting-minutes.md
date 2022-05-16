@@ -1,5 +1,12 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, May 16, 20022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Tom, Dana, Anna
+- ODS has the new vocabularíes (including new LOINC) and will make available in BQ
+- PN (Tom) provides access to public release of MIMIC IV 2.0 in BQ (add users for Anna and Mik)
+- ODS converts mappings and adds them to github and BQ, then processes ETL with new vocabularies, mappings and MIMIC IV v2.0
+- timeline: vocabularies and mappings until end of this week, ETL until end of next week
+
 ## Monday, May 2, 20022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Tom, Dana
 - version 2.0 still in review
