@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 13, 20022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Tom, Manlik, Dana
+- ODHSI vocabularies (latest release) are available in ODS BQ
+- V2 of MIMIC IV has been [released](https://physionet.org/content/mimiciv/2.0/), but not yet published to PhysioNet BQ
+- once available, please add Mik and Anna as users
+- Anna and Mik to work on a new ETL run (small adjustment for core > hosp schema) with the new vocabularies and mappings 
+- inputevents to be reviewed if they can be added / what has been changed
+- target a paper to illustrate what has been done and how it can be used, recognition of all participants (e.g. mapping process, building of concept sets)
+- 
+
 ## Monday, May 16, 20022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Tom, Dana, Anna
 - ODS has the new vocabularíes (including new LOINC) and will make available in BQ
