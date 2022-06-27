@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 27, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Tom, Dana, Xavi
+- MIMIC IV v2.0 is out and can be accessed from BQ: mimiciv_hosp and mimiciv_icu
+- Information / release notes is [here](https://physionet.org/content/mimiciv/2.0/)
+- waveform (numeric measurement) mappings have been added to the shared [folder](https://drive.google.com/drive/u/0/folders/13B-6MfQJDmNReiloONtTSO7UXcgJyIiu) => determine if they can be used for the current MIMIC IV v2.0 setup or how they are used together with waveforms (consult with Manlik)
+- merging mappings with existing mapped concepts to prepare for a new ETL run
+- inputevents still to be decided if it can be added
+- after finalizing, fix and publish the [full](https://physionet.org/projects/dP0GckqetROp5SmY4Qfu/overview/)data publication including all the other contributors (see attendee list)
+
 ## Monday, June 13, 20022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Tom, Manlik, Dana
 - ODHSI vocabularies (latest release) are available in ODS BQ
