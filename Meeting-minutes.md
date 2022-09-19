@@ -1,5 +1,31 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, Sep 19, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Andrew
+- ETL with MIMIC IV v2.0 and new mappings has been performed
+- DQD results look pretty acceptable, spot checks of failed messages still look like the results should be okay
+- inputevents are still missing to enrich the drug exposure
+- care site / location: have we fixed the problem recorded in November 2021? (probably not, would require an enhancement in Atlas => are there vocabulary / mapping related improvements?) Research question: can we identify patients we can calculate SOFA scores for that are on ICU?
+- Reproducing the IAC study might now have become easier with better measurements mapping, imputing that a patient is on a ventilator by having a ventilator related measurement (15 possible values for that in the data):
+
+| concept_id | concept_name | measurement_source_value |
+| --- | --- | --- |
+| 21490854 | Tidal volume Ventilator --on ventilator | 224684 |
+| 3022875 | Positive end expiratory pressure setting Ventilator | 50819 |
+| 3017594 | Tidal volume.spontaneous --on ventilator | 224421 |
+| 40760766 | Tidal volume.inspired maximum setting Ventilator alarm | 223874 |
+| 3004921 | Ventilation mode Ventilator | 223849 |
+| 3012410 | Tidal volume setting Ventilator | 50826 |
+| 3004921 | Ventilation mode Ventilator | 50828 |
+| 21490854 | Tidal volume Ventilator --on ventilator | 224685 |
+| 40762903 | Apnea interval Ventilator alarm | 223876 |
+| 3025439 | Airway pressure Ventilator --at peak inspiratory flow maximum setting | 223873 |
+| 3022875 | Positive end expiratory pressure setting Ventilator | 220339 |
+| 3007469 | Breath rate setting Ventilator | 224688 |
+| 3017594 | Tidal volume.spontaneous --on ventilator | 224686 |
+| 36303946 | Pressure.plateau Respiratory system airway --on ventilator | 224696 |
+| 3000461 | Pressure support setting Ventilator | 224701 |
+
 ## Monday, June 27, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Tom, Dana, Xavi
 - MIMIC IV v2.0 is out and can be accessed from BQ: mimiciv_hosp and mimiciv_icu
