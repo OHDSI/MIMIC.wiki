@@ -1,5 +1,11 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, Oct 3, 2022 - Bi-Weekly requirements meeting
+Attendees - Mik, Abdulrahman, Manlik
+- Latest ETL is now in Atlas, but the Atlas instance was outdated and had to be upgraded (still pending)
+- Manlik has converted MIMIC IV waveform to an OMOP CDM, applied data compression techniques, data reduction, created a local vocabulary, used source value field to keep information about waveform file
+- add to PhysioNet publication v1.0: mappings, new findings in waveform integration
+
 ## Monday, Sep 19, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Andrew
 - ETL with MIMIC IV v2.0 and new mappings has been performed
