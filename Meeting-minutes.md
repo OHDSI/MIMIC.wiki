@@ -1,5 +1,14 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, Oct 31, 2022 - Bi-Weekly requirements meeting
+Attendees - Tom, Andrew, Mik, Abdulrahman, Manlik
+- [Atlas](https://atlas-gcp.odysseusinc.com/#/home) is finally up again and UAT can be concluded
+- CHORUS initiative would like to have the OMOP CDM dataset for demo versions
+- waveform representation for CHORUS - learn from Manlik's work
+- phenotype development for QA, start with a MIMICinOMOP (at Tufts?) instance for building those?
+- access restrictions to OMOP'ed MIMIC content as of PhysioNet
+- conclude project (and meetings) and finalize v1.0 PhysioNet publication
+
 ## Monday, Oct 3, 2022 - Bi-Weekly requirements meeting
 Attendees - Mik, Abdulrahman, Manlik
 - Latest ETL is now in Atlas, but the Atlas instance was outdated and had to be upgraded (still pending)
