@@ -1,5 +1,15 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, Dec 9, 2023 - Bi-Weekly requirements meeting
+Attendees - Gigi, Andrew, Mik
+- [UAT document](https://docs.google.com/document/d/1f9vogEWcNszjAxVF9W7TsI6zPDwWB5hP/edit) being revised 
+- Polina (and Kyle) to support in the UAT, get 80% adherence to the IAC publication
+- current obstacle: Ventilation mode value "Standby" has not been transferred into the OMOP CDM
+- possible cause: ETL has been run on an outdated source
+- re-run the ETL and check the results
+- in parallel Tufts gets access to the MIMIC IV source data and transfers it to their environment, adopts the existing ETL
+- adjustments to the ETL should go into a separate branch / folder to reflect changes in a non-GCP environment
+
 ## Monday, Oct 31, 2022 - Bi-Weekly requirements meeting
 Attendees - Tom, Andrew, Mik, Abdulrahman, Manlik
 - [Atlas](https://atlas-gcp.odysseusinc.com/#/home) is finally up again and UAT can be concluded
