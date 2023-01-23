@@ -1,6 +1,11 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
-## Monday, Dec 9, 2023 - Bi-Weekly requirements meeting
+## Monday, Jan 23, 2023 - Bi-Weekly requirements meeting
+- UAT still stalled because another ETL has not been run
+- if another ETL run is not successful, the entire operation will be shifted to the Tufts environment including UAT
+- access to the OMOP'ed MIMIC dataset within the Tufts environment must be governed according to PhysioNet access restrictions
+
+## Monday, Dec 9, 2022 - Bi-Weekly requirements meeting
 Attendees - Gigi, Andrew, Mik
 - [UAT document](https://docs.google.com/document/d/1f9vogEWcNszjAxVF9W7TsI6zPDwWB5hP/edit) being revised 
 - Polina (and Kyle) to support in the UAT, get 80% adherence to the IAC publication
