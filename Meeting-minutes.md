@@ -1,8 +1,20 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, Mar 20, 2023 - Bi-Weekly requirements meeting
+Attendees - Andrew, Mik
+- ETL for MIMIC v2.2 has been run, DQD (v1.4.1, the json is not readable by newer versions) and Achilles were run, the GCP BigQuery schema is connected to Atlas 
+ => the UAT can commence again
+- we hear reports that there are huge gaps in mapping ditems to concepts even for high frequency concepts
+> we will run metrics to check this! if a large number of new ditems had been added, this would explain it (as no new mapping was introduced)
+- The OMOP CDM can be transferred to PhysioNet after UAT, the publication for the full version finalized
+- We are asking Anna to
+ 1) refresh github with her latest changes (code and mapping)
+ 2) run the metrics
+ 3) maybe adjust the instructions to reflect the latest version of the logic / procedure for running the ETL
+
 ## Monday, Jan 23, 2023 - Bi-Weekly requirements meeting
 - UAT still stalled because another ETL has not been run
-- if another ETL run is not successful, the entire operation will be shifted to the Tufts environment including UAT
+- if another ETL run is not successfully, the entire operation will be shifted to the Tufts environment including UAT
 - access to the OMOP'ed MIMIC dataset within the Tufts environment must be governed according to PhysioNet access restrictions
 
 ## Monday, Dec 9, 2022 - Bi-Weekly requirements meeting
