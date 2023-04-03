@@ -1,5 +1,13 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, Apr 3, 2023 - Bi-Weekly requirements meeting
+Attendees - Andrew, Mik, Tom
+- MIMIC @ Tufts also to combine with work around SSSOM for (custom) mapping
+- Tufts planning to convert the MIMIC ETL to work on MS SQLServer (OHDSI SQL) 
+- Mik to review Polina's finding of unmapped items against the latest metrics
+- find a time for UAT - May 4th 8am ET
+- compare with Rishi/Alistair [work](https://github.com/MIT-LCP/mimic-code/blob/main/mimic-iv/concepts_postgres/postgres-functions.sql) on MIMIC IV
+
 ## Monday, Mar 20, 2023 - Bi-Weekly requirements meeting
 Attendees - Andrew, Mik
 - ETL for MIMIC v2.2 has been run, DQD (v1.4.1, the json is not readable by newer versions) and Achilles were run, the GCP BigQuery schema is connected to Atlas 
