@@ -1,5 +1,10 @@
 This is a collection of meeting minutes. Latest entries are in the top.
 
+## Monday, June 26, 2023 - wrap up meeting
+- Use [sofa.sql](https://github.com/MIT-LCP/mimic-code/blob/main/mimic-iv/concepts/score/sofa.sql) and rebuild for the OMOP CDM dataset
+- Finalize PhysioNet project
+- Create dump or if not possible other means of transfer to PhysioNet
+
 ## Monday, Apr 3, 2023 - Bi-Weekly requirements meeting
 Attendees - Andrew, Mik, Tom
 - MIMIC @ Tufts also to combine with work around SSSOM for (custom) mapping
